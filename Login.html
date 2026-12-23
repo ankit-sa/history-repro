@@ -5,6 +5,9 @@
 <p id="dbg"></p>
 <script>
 // Like vetat: a logged-in visitor is sent on to the start page.
-if (document.cookie.indexOf('sess=1') !== -1) location.replace('start.html');
+// pageshow also fires when Chrome restores this page from its back-forward cache.
+window.addEventListener('pageshow', function () {
+  if (document.cookie.indexOf('sess=1') !== -1) location.replace('start.html');
+});
 document.getElementById('dbg').textContent = 'history.length=' + history.length;
 </script></body></html>
