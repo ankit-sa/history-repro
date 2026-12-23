@@ -1,0 +1,6 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Repro app</title></head><body>
+<p>Loading…</p>
+<script>
+// Like vetat: the root sends a visitor who is not logged in to the login page (replace, no new history entry).
+if (document.cookie.indexOf('sess=1') === -1) location.replace('Login.html'); else location.replace('start.html');
+</script></body></html>

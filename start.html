@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Repro start</title>
+<style>header{display:flex;gap:16px;align-items:center;padding:12px;border-bottom:1px solid #ccc}#logo{font-weight:bold}</style></head><body>
+<header>
+  <button id="logo" type="button" onclick="history.go(-(history.length - 1))">Repro Logo</button>
+  <span>Hallo Demo</span>
+</header>
+<nav><a id="admin" href="admin.html">Verwaltung</a></nav>
+<h1>Start page</h1>
+<p id="dbg"></p>
+<script>document.getElementById('dbg').textContent = 'history.length=' + history.length;</script>
+</body></html>
